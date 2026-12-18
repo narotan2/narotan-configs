@@ -1,0 +1,203 @@
+{
+  "author": "narotan2",
+  "description": "Official UI preset: Night Rem, music and spectator widgets.",
+  "format": "narotan-config",
+  "name": "Night Rem UI",
+  "settings": {
+    "aim": {
+      "curve": 0,
+      "enabled": false,
+      "fov": 8.0,
+      "fov_color": 8040953,
+      "fov_fill": false,
+      "fov_fill_opacity": 18.0,
+      "fov_thickness": 1.0,
+      "mode": 1,
+      "point": 0,
+      "prediction": true,
+      "priority0": 1,
+      "priority1": 2,
+      "priority2": 2,
+      "priority3": 2,
+      "priority4": 0,
+      "show_fov": true,
+      "smooth": 5.0
+    },
+    "auto_attack": {
+      "bosses": false,
+      "delay_max_ms": 100.0,
+      "delay_min_ms": 40.0,
+      "delay_ms": 0.0,
+      "enabled": false,
+      "neutrals": false,
+      "orbs": false,
+      "players": true,
+      "random_delay": false,
+      "troopers": true
+    },
+    "box": {
+      "enabled": false,
+      "enemies": true,
+      "enemy_color": 16349818,
+      "max_distance": 0.0,
+      "teammate_color": 8040953,
+      "teammates": false
+    },
+    "box_style": {
+      "corner_percent": 25.0,
+      "fill": false,
+      "fill_opacity": 18.0,
+      "outline": true,
+      "outline_color": 0,
+      "outline_width": 1.0,
+      "rounding": 0.0,
+      "style": 0,
+      "thickness": 1.0
+    },
+    "camera_fov": {
+      "degrees": 90.0,
+      "enabled": false
+    },
+    "colors": {
+      "box0": {
+        "rainbow": false
+      },
+      "box1": {
+        "rainbow": false
+      },
+      "box2": {
+        "rainbow": false
+      },
+      "client": {
+        "rainbow": false,
+        "rgb": 8040953
+      },
+      "fov": {
+        "rainbow": false
+      },
+      "health0": {
+        "rainbow": false
+      },
+      "health1": {
+        "rainbow": false
+      },
+      "jump": {
+        "rainbow": false,
+        "rgb": 8040953
+      },
+      "line0": {
+        "rainbow": false,
+        "rgb": 8040953
+      },
+      "line1": {
+        "rainbow": false,
+        "rgb": 8040953
+      },
+      "particles": {
+        "rainbow": false,
+        "rgb": 8040953
+      }
+    },
+    "glow": {
+      "enabled": false,
+      "enemies": true,
+      "enemy_color": 16349818,
+      "teammate_color": 8040953,
+      "teammates": false
+    },
+    "health": {
+      "background": 3355443,
+      "color": 6680405,
+      "dynamic_color": true,
+      "enabled": false,
+      "fade": false,
+      "fade_ms": 180.0,
+      "format": 2,
+      "gap": 8.0,
+      "glow": false,
+      "glow_strength": 30.0,
+      "position": 0,
+      "segments": 12.0,
+      "show_text": true,
+      "style": 0,
+      "thickness": 4.0
+    },
+    "hits": {
+      "color": 16185078,
+      "lifetime": 1.0,
+      "sample": 0,
+      "size": 8.0,
+      "sound": false,
+      "view": false
+    },
+    "jump": {
+      "enabled": false,
+      "lifetime": 1.2000000476837158,
+      "radius": 70.0
+    },
+    "lines": {
+      "line0": {
+        "enabled": false,
+        "lifetime": 1.0,
+        "width": 2.0
+      },
+      "line1": {
+        "enabled": false,
+        "lifetime": 1.0,
+        "width": 2.0
+      }
+    },
+    "movement": {
+      "bunny_hop": {
+        "enabled": false,
+        "key": 32
+      },
+      "wall_jump": {
+        "enabled": false,
+        "key": 32
+      },
+      "zipline_boost": {
+        "enabled": false,
+        "key": 17
+      }
+    },
+    "music": {
+      "enabled": true,
+      "scale": 100.0,
+      "x": 0.029999999329447746,
+      "y": 0.07999999821186066
+    },
+    "parry": {
+      "delay_max_ms": 100.0,
+      "delay_min_ms": 40.0,
+      "delay_ms": 50.0,
+      "enabled": false,
+      "fov": 180.0,
+      "heavy": true,
+      "lead_ms": 120.0,
+      "light": true,
+      "random_delay": false
+    },
+    "particles": {
+      "count": 100.0,
+      "enabled": false,
+      "radius": 450.0,
+      "shape": 1,
+      "size": 6.0,
+      "speed": 12.0
+    },
+    "spectators": {
+      "enabled": true,
+      "scale": 100.0,
+      "x": 0.9800000190734863,
+      "y": 0.03999999910593033
+    },
+    "ui": {
+      "category": 0,
+      "font": 0,
+      "scale_index": 1,
+      "theme": 1
+    }
+  },
+  "version": 1
+}

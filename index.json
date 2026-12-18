@@ -1,0 +1,20 @@
+{
+  "format": "narotan-config-catalog",
+  "version": 1,
+  "items": [
+    {
+      "name": "Classic starter",
+      "author": "narotan2",
+      "description": "Official starter: default settings, modules off.",
+      "id": "classic-starter",
+      "sha256": "4c5f2aa4afe2519b59881acd2ad51a10564cf6130be69443b93603398523ba23"
+    },
+    {
+      "name": "Night Rem UI",
+      "author": "narotan2",
+      "description": "Official UI preset: Night Rem, music and spectator widgets.",
+      "id": "night-rem-ui",
+      "sha256": "5606c51d87cec2c787c068b3a4fd310d1531673fe197900cd156249d1c1f96be"
+    }
+  ]
+}

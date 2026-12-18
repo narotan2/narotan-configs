@@ -1,0 +1,777 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Narotan config v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format",
+    "version",
+    "name",
+    "author",
+    "description",
+    "settings"
+  ],
+  "properties": {
+    "format": {
+      "const": "narotan-config"
+    },
+    "version": {
+      "const": 1
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 192
+    },
+    "author": {
+      "type": "string",
+      "maxLength": 96
+    },
+    "description": {
+      "type": "string",
+      "maxLength": 1024
+    },
+    "settings": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "aim": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            },
+            "show_fov": {
+              "type": "boolean"
+            },
+            "prediction": {
+              "type": "boolean"
+            },
+            "fov_fill": {
+              "type": "boolean"
+            },
+            "fov": {
+              "type": "number",
+              "minimum": 1,
+              "maximum": 45
+            },
+            "smooth": {
+              "type": "number",
+              "minimum": 1,
+              "maximum": 20
+            },
+            "fov_thickness": {
+              "type": "number",
+              "minimum": 1,
+              "maximum": 8
+            },
+            "fov_fill_opacity": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            },
+            "mode": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "point": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 2
+            },
+            "curve": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 3
+            },
+            "fov_color": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 16777215
+            },
+            "priority0": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4
+            },
+            "priority1": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4
+            },
+            "priority2": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4
+            },
+            "priority3": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4
+            },
+            "priority4": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 4
+            }
+          }
+        },
+        "auto_attack": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            },
+            "players": {
+              "type": "boolean"
+            },
+            "troopers": {
+              "type": "boolean"
+            },
+            "neutrals": {
+              "type": "boolean"
+            },
+            "bosses": {
+              "type": "boolean"
+            },
+            "orbs": {
+              "type": "boolean"
+            },
+            "random_delay": {
+              "type": "boolean"
+            },
+            "delay_ms": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 2000
+            },
+            "delay_min_ms": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 2000
+            },
+            "delay_max_ms": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 2000
+            }
+          }
+        },
+        "parry": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            },
+            "heavy": {
+              "type": "boolean"
+            },
+            "light": {
+              "type": "boolean"
+            },
+            "random_delay": {
+              "type": "boolean"
+            },
+            "fov": {
+              "type": "number",
+              "minimum": 15,
+              "maximum": 360
+            },
+            "lead_ms": {
+              "type": "number",
+              "minimum": 20,
+              "maximum": 250
+            },
+            "delay_ms": {
+              "type": "number",
+              "minimum": 1,
+              "maximum": 2000
+            },
+            "delay_min_ms": {
+              "type": "number",
+              "minimum": 1,
+              "maximum": 2000
+            },
+            "delay_max_ms": {
+              "type": "number",
+              "minimum": 1,
+              "maximum": 2000
+            }
+          }
+        },
+        "movement": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "wall_jump": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "enabled": {
+                  "type": "boolean"
+                },
+                "key": {
+                  "type": "integer",
+                  "minimum": 8,
+                  "maximum": 255
+                }
+              }
+            },
+            "zipline_boost": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "enabled": {
+                  "type": "boolean"
+                },
+                "key": {
+                  "type": "integer",
+                  "minimum": 8,
+                  "maximum": 255
+                }
+              }
+            },
+            "bunny_hop": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "enabled": {
+                  "type": "boolean"
+                },
+                "key": {
+                  "type": "integer",
+                  "minimum": 8,
+                  "maximum": 255
+                }
+              }
+            }
+          }
+        },
+        "camera_fov": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            },
+            "degrees": {
+              "type": "number",
+              "minimum": 60,
+              "maximum": 140
+            }
+          }
+        },
+        "box": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            },
+            "enemies": {
+              "type": "boolean"
+            },
+            "teammates": {
+              "type": "boolean"
+            },
+            "enemy_color": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 16777215
+            },
+            "teammate_color": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 16777215
+            },
+            "max_distance": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 20000
+            }
+          }
+        },
+        "glow": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            },
+            "enemies": {
+              "type": "boolean"
+            },
+            "teammates": {
+              "type": "boolean"
+            },
+            "enemy_color": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 16777215
+            },
+            "teammate_color": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 16777215
+            }
+          }
+        },
+        "box_style": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "outline": {
+              "type": "boolean"
+            },
+            "fill": {
+              "type": "boolean"
+            },
+            "style": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 2
+            },
+            "outline_color": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 16777215
+            },
+            "thickness": {
+              "type": "number",
+              "minimum": 1,
+              "maximum": 6
+            },
+            "rounding": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 40
+            },
+            "corner_percent": {
+              "type": "number",
+              "minimum": 10,
+              "maximum": 50
+            },
+            "outline_width": {
+              "type": "number",
+              "minimum": 1,
+              "maximum": 4
+            },
+            "fill_opacity": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            }
+          }
+        },
+        "health": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            },
+            "format": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 2
+            },
+            "fade": {
+              "type": "boolean"
+            },
+            "glow": {
+              "type": "boolean"
+            },
+            "dynamic_color": {
+              "type": "boolean"
+            },
+            "show_text": {
+              "type": "boolean"
+            },
+            "position": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 3
+            },
+            "style": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "color": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 16777215
+            },
+            "background": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 16777215
+            },
+            "thickness": {
+              "type": "number",
+              "minimum": 2,
+              "maximum": 12
+            },
+            "gap": {
+              "type": "number",
+              "minimum": 2,
+              "maximum": 24
+            },
+            "segments": {
+              "type": "number",
+              "minimum": 4,
+              "maximum": 32
+            },
+            "glow_strength": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            },
+            "fade_ms": {
+              "type": "number",
+              "minimum": 30,
+              "maximum": 800
+            }
+          }
+        },
+        "particles": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            },
+            "shape": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 8
+            },
+            "count": {
+              "type": "number",
+              "minimum": 10,
+              "maximum": 250
+            },
+            "size": {
+              "type": "number",
+              "minimum": 1,
+              "maximum": 10
+            },
+            "speed": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 60
+            },
+            "radius": {
+              "type": "number",
+              "minimum": 100,
+              "maximum": 1000
+            }
+          }
+        },
+        "jump": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            },
+            "radius": {
+              "type": "number",
+              "minimum": 20,
+              "maximum": 200
+            },
+            "lifetime": {
+              "type": "number",
+              "minimum": 0.3,
+              "maximum": 5
+            }
+          }
+        },
+        "lines": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "line0": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "enabled": {
+                  "type": "boolean"
+                },
+                "width": {
+                  "type": "number",
+                  "minimum": 1,
+                  "maximum": 8
+                },
+                "lifetime": {
+                  "type": "number",
+                  "minimum": 1,
+                  "maximum": 5
+                }
+              }
+            },
+            "line1": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "enabled": {
+                  "type": "boolean"
+                },
+                "width": {
+                  "type": "number",
+                  "minimum": 1,
+                  "maximum": 8
+                },
+                "lifetime": {
+                  "type": "number",
+                  "minimum": 1,
+                  "maximum": 5
+                }
+              }
+            }
+          }
+        },
+        "music": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            },
+            "x": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "y": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "scale": {
+              "type": "number",
+              "minimum": 75,
+              "maximum": 150
+            }
+          }
+        },
+        "spectators": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            },
+            "x": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "y": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "scale": {
+              "type": "number",
+              "minimum": 50,
+              "maximum": 200
+            }
+          }
+        },
+        "hits": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "sound": {
+              "type": "boolean"
+            },
+            "view": {
+              "type": "boolean"
+            },
+            "sample": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 3
+            },
+            "size": {
+              "type": "number",
+              "minimum": 3,
+              "maximum": 20
+            },
+            "lifetime": {
+              "type": "number",
+              "minimum": 1,
+              "maximum": 5
+            },
+            "color": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 16777215
+            }
+          }
+        },
+        "ui": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "theme": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 2
+            },
+            "category": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 2
+            },
+            "font": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 3
+            },
+            "scale_index": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            }
+          }
+        },
+        "colors": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "client": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "rainbow": {
+                  "type": "boolean"
+                },
+                "rgb": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 16777215
+                }
+              }
+            },
+            "fov": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "rainbow": {
+                  "type": "boolean"
+                }
+              }
+            },
+            "particles": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "rainbow": {
+                  "type": "boolean"
+                },
+                "rgb": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 16777215
+                }
+              }
+            },
+            "jump": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "rainbow": {
+                  "type": "boolean"
+                },
+                "rgb": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 16777215
+                }
+              }
+            },
+            "line0": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "rainbow": {
+                  "type": "boolean"
+                },
+                "rgb": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 16777215
+                }
+              }
+            },
+            "line1": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "rainbow": {
+                  "type": "boolean"
+                },
+                "rgb": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 16777215
+                }
+              }
+            },
+            "box0": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "rainbow": {
+                  "type": "boolean"
+                }
+              }
+            },
+            "box1": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "rainbow": {
+                  "type": "boolean"
+                }
+              }
+            },
+            "box2": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "rainbow": {
+                  "type": "boolean"
+                }
+              }
+            },
+            "health0": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "rainbow": {
+                  "type": "boolean"
+                }
+              }
+            },
+            "health1": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "rainbow": {
+                  "type": "boolean"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
